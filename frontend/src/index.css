@@ -1,0 +1,43 @@
+:root {
+  --bg: radial-gradient(1200px 600px at 10% 0%, #0b1220 0%, #0b1220 40%, #0e1a33 100%);
+  --surface: rgba(17, 24, 39, 0.7);
+  --border: rgba(59, 73, 99, 0.35);
+  --primary: #7c5cff;
+  --primary-600: #6b46ff;
+  --accent: #22c55e;
+  --text: #e5e7eb;
+  --muted: #9ca3af;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+  color-scheme: dark;
+  color: var(--text);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--bg);
+}
+
+h1 { font-size: 2rem; line-height: 1.2; margin: 0; }
+
+button {
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  padding: 0.6em 1.1em;
+  font-size: 0.95em;
+  font-weight: 600;
+  font-family: inherit;
+  background: linear-gradient(180deg, var(--primary) 0%, var(--primary-600) 100%);
+  box-shadow: 0 8px 20px rgba(124, 92, 255, 0.25);
+  cursor: pointer;
+  transition: transform 120ms ease, box-shadow 120ms ease;
+}
+button:hover { transform: translateY(-1px); box-shadow: 0 10px 24px rgba(124, 92, 255, 0.35); }
+button:active { transform: translateY(0); }
